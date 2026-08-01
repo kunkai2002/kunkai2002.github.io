@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kunkai2002.qingdao",
+      "sha256_cert_fingerprints": [
+        "43:09:DD:13:AB:18:39:76:71:1B:60:6E:22:DC:6E:BB:C2:80:9B:9D:C7:55:62:E7:BE:E6:A9:85:D2:EC:AD:69"
+      ]
+    }
+  }
+]
